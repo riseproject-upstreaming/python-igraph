@@ -150,6 +150,7 @@ jobs:
 
   build_wheel_macos:
     name: Build wheels on macOS (${{ matrix.wheel_arch }})
+    if: false
     runs-on: macos-latest
     env:
       LLVM_VERSION: "14.0.5"
